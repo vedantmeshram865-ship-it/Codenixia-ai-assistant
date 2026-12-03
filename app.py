@@ -234,25 +234,28 @@ def page_admin() -> None:
     st.title("📊 Admin Dashboard")
     st.caption("Manage enquiries, monitor performance and review automation activity.")
 
-    # Keep the existing authentication configuration to avoid breaking local secrets.
-    admin_pw = get_setting("ADMIN_PASSWORD", "admin123")
+    
+    # Secure admin authentication using Streamlit secrets
+    admin_pw = get_setting("ADMIN_PASSWORD")
+
+    if not admin_pw:
+        st.error("Admin login is not configured. Please add ADMIN_PASSWORD in Streamlit Secrets.")
+        return
+
     if not st.session_state.get("admin_ok"):
         with st.form("admin_login"):
             password = st.text_input("Admin password", type="password")
             login = st.form_submit_button("Login", type="primary")
+
         if login:
             if hmac.compare_digest(password.encode(), admin_pw.encode()):
                 st.session_state.admin_ok = True
                 st.rerun()
             else:
                 st.error("Incorrect password.")
-        if not get_setting("ADMIN_PASSWORD"):
-            st.warning(
-                "The app is using the default password `admin123`. Set a strong "
-                "`ADMIN_PASSWORD` in your local secrets before deployment."
-            )
-        return
 
+        return
+        
     top_left, top_right = st.columns([6, 1])
     with top_right:
         if st.button("Logout", use_container_width=True):
