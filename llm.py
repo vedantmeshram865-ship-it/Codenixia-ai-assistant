@@ -7,8 +7,8 @@ from typing import Dict, List, Optional, Tuple
 
 import requests
 
-from src.config import COMPANY_NAME, COMPANY_SITE, get_setting
-from src.knowledge import fallback_answer, retrieve
+from config import COMPANY_NAME, COMPANY_SITE, get_setting
+from knowledge import fallback_answer, retrieve
 
 TIMEOUT = 40
 GEMINI_FALLBACK_MODELS = ["gemini-3.5-flash-lite"]
