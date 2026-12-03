@@ -3,7 +3,7 @@ import json
 import re
 from typing import Dict, List
 
-from src.config import KB_PATH
+from config import KB_PATH
 
 _STOP = {
     "the", "a", "an", "is", "are", "of", "to", "in", "for", "and", "or", "do", "does", "i", "you", "me", "my",
