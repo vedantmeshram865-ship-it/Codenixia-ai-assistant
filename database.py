@@ -6,7 +6,7 @@ from typing import Any, Dict, List, Optional
 
 import pandas as pd
 
-from src.config import DATA_DIR, DB_PATH
+from config import DATA_DIR, DB_PATH
 
 LEAD_STATUSES = ["New", "Contacted", "Qualified", "Converted", "Closed"]
 
