@@ -9,12 +9,11 @@ import uuid
 import pandas as pd
 import streamlit as st
 
-from src import database as db
-from src.automation import process_new_lead, validate_lead
-from src.config import COMPANY_NAME, COMPANY_SITE, get_setting, smtp_configured
-from src.knowledge import detect_lead_intent
-from src.llm import active_provider, chat_reply
-
+import database as db
+from automation import process_new_lead, validate_lead
+from config import COMPANY_NAME, COMPANY_SITE, get_setting, smtp_configured
+from knowledge import detect_lead_intent
+from llm import active_provider, chat_reply
 st.set_page_config(page_title=f"{COMPANY_NAME} AI Assistant", page_icon="🤖", layout="wide")
 
 # Lightweight styling; all functionality remains native Streamlit.
