@@ -5,9 +5,9 @@ import smtplib
 from email.message import EmailMessage
 from typing import Dict, List, Tuple
 
-from src import database as db
-from src.config import COMPANY_NAME, COMPANY_SITE, CSV_LOG_PATH, DATA_DIR, get_setting, smtp_configured
-from src.llm import generate_text
+import database as db
+from config import COMPANY_NAME, COMPANY_SITE, CSV_LOG_PATH, DATA_DIR, get_setting, smtp_configured
+from llm import generate_text
 
 EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 PHONE_RE = re.compile(r"^\+?[0-9][0-9\s\-]{7,14}$")
