@@ -6,7 +6,6 @@ It combines an LLM chatbot, lead capture, storage, an automation workflow, an ad
 **Live app:** `https://codenixia-ai-assistant-jqemgfnzswerzoryuesngb.streamlit.app/`  
 **Demo video:** `https://drive.google.com/file/d/18Le0G4ZGY4dJeXviX-euSfTISNOjx5a-/view?usp=drivesdk`
 
-![Architecture](docs/architecture.png)
 
 ## ✅ Assessment requirements → implementation
 
