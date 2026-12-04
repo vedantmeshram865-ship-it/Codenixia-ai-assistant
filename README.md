@@ -3,8 +3,8 @@
 An end-to-end AI business assistant built for the **Codenixia Round-1 AI / LLM / Automation assessment**.
 It combines an LLM chatbot, lead capture, storage, an automation workflow, an admin dashboard and cloud deployment.
 
-**Live app:** `https://<your-app-name>.streamlit.app`  ← replace after deploying
-**Demo video:** `<your video link>`
+**Live app:** `https://codenixia-ai-assistant-jqemgfnzswerzoryuesngb.streamlit.app/`  
+**Demo video:** `https://drive.google.com/file/d/18Le0G4ZGY4dJeXviX-euSfTISNOjx5a-/view?usp=drivesdk`
 
 ![Architecture](docs/architecture.png)
 
